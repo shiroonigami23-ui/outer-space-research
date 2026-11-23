@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-23",
  "streams": {
   "artemis": [
    {
@@ -32,6 +32,12 @@
   "chandrayaan-4-5": [],
   "europa-clipper": [
    {
+    "title": "Neptune Core Engine: Europa Clipper Tracking Orbital Prediction",
+    "date": "2026-11-19",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24358045"
+   },
+   {
     "title": "Preliminary Contingency Trajectory Design for Multi-Moon Tours: Application to Europa Clipper",
     "date": "2026-08-20",
     "venue": "Journal of Guidance Control and Dynamics",
@@ -42,12 +48,6 @@
     "date": "2026-08-06",
     "venue": "Geophysical Research Letters",
     "url": "https://doi.org/10.1029/2025gl120835"
-   },
-   {
-    "title": "Predictive Framework for Upcoming Planetary Flyby Anomalies: JUICE 2026, Europa Clipper 2026, and JUICE 2029",
-    "date": "2026-07-06",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.21216678"
    }
   ],
   "tianwen-2": [
@@ -92,25 +92,31 @@
   ],
   "dark-energy": [
    {
-    "title": "Gravitational Hydrodynamics of the Continuous Substrate with Action Resistance (X): From the Casimir Effect and Resolution of the Vacuum Catastrophe to the Mechanical Derivation of G and Galactic Dynamics Without Dark Ma",
-    "date": "2026-11-15",
+    "title": "What Builds the a0 Law's Standing Halo? Black Holes, Dark-Energy Conversion and Clock Completions Eliminated, and the Problem Narrowed to Delivery",
+    "date": "2026-11-22",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24231816"
+    "url": "https://doi.org/10.5281/zenodo.24431188"
    },
    {
-    "title": "On the Unified Field Equation: From Principal Bundle Geometry to Dark Matter, Dark Energy, and Fermion Generations (V3)",
-    "date": "2026-11-15",
-    "venue": "",
-    "url": "https://doi.org/10.13140/rg.2.2.29670.59206"
+    "title": "Yuanology 372 (Related To Yuanology 369) • Physical Domain of Validity and Four Quantitative Observational Predictions of the Quantum Gravity–Gauge Coupling Scale Relation and Macroscopic Dynamic Dark Energy Formula 圓學37",
+    "date": "2026-11-21",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24425047"
    },
    {
-    "title": "Cosmological Coupling and Gravitational Ingestion: A Theoretical Inquiry into Black Holes as Potential Drivers of Dark Energy",
-    "date": "2026-11-15",
+    "title": "Yuanology 370 (《圓學 370》) The \"Safety Valve\" System Preventing the Vacuum Catastrophe in Yuanology 369's Macroscopic Dynamic Dark Energy Density Formula: The Contemporary Electroweak Boundary Holographic Freeze-Out Mechan",
+    "date": "2026-11-21",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24236183"
+    "url": "https://doi.org/10.5281/zenodo.24411564"
    }
   ],
   "early-galaxies": [
+   {
+    "title": "The Escape Fraction Budget: Required Ionizing Escape Against the Values Observed in Early Galaxies",
+    "date": "2026-11-17",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24298604"
+   },
    {
     "title": "The Nitrogen Excess in Early Galaxies as a Test of Enrichment by Very Massive Stars",
     "date": "2026-11-13",
@@ -122,15 +128,15 @@
     "date": "2026-11-12",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
     "url": "https://doi.org/10.5281/zenodo.24165833"
-   },
-   {
-    "title": "No Blue without Red: Evolutionary Properties of Super-Early Galaxies",
-    "date": "2026-10-30",
-    "venue": "The Open Journal of Astrophysics",
-    "url": "https://doi.org/10.33232/001c.173391"
    }
   ],
   "biosignatures": [
+   {
+    "title": "Can Statistical Process Control be Applied to Identify and Classify Depressive Disorders from Peripheral Biosignatures?",
+    "date": "2026-11-01",
+    "venue": "Chemical engineering transactions",
+    "url": "https://openalex.org/W7234670085"
+   },
    {
     "title": "Boron isotope fractionation in siliceous hot spring sinters: Geochemical implications for biosignatures",
     "date": "2026-10-08",
@@ -142,52 +148,46 @@
     "date": "2026-10-05",
     "venue": "The Journal of Infectious Diseases",
     "url": "https://doi.org/10.1093/infdis/jiag466"
-   },
-   {
-    "title": "The Effects of M Star Age-dependent Ultraviolet Emission on Detecting and Interpreting Exoplanet Biosignatures",
-    "date": "2026-09-29",
-    "venue": "The Astrophysical Journal",
-    "url": "https://doi.org/10.3847/1538-4357/ae994a"
    }
   ],
   "hubble-tension": [
    {
-    "title": "The Hubble Tension",
-    "date": "2026-11-13",
-    "venue": "Journal of Electrical Electronics Engineering",
-    "url": "https://doi.org/10.33140/jeee.05.06.02"
+    "title": "Spectral running, interacting dark radiation, and the Hubble tension in light of ACT DR6 data",
+    "date": "2026-11-19",
+    "venue": "Physical review. D/Physical review. D.",
+    "url": "https://doi.org/10.1103/c68x-58mj"
    },
    {
-    "title": "Covariant Unification of Curved Space-Time and Planar Gauge-Thermodynamic Submanifolds within the Sovereign 16 × 16 Matrix (ˆ︂ M ToE 16×16 ): Analytical Resolution of the Hubble Tension via the SNFCU/SLGEMM/SCUMM Framewo",
-    "date": "2026-11-13",
-    "venue": "",
-    "url": "https://doi.org/10.13140/rg.2.2.16753.44646"
+    "title": "EqX-QFL (Continuous Spatial Lattice) The Hubble Tension Resolution Continuous Spatial Lattice Damping",
+    "date": "2026-11-18",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24332305"
    },
    {
-    "title": "Testing a Transient Extended Cuscuton as a Solution to the Hubble Tension",
-    "date": "2026-11-13",
-    "venue": "Symmetry",
-    "url": "https://doi.org/10.3390/sym18111904"
+    "title": "A phase dependent mechanism for the hubble tension in oscillatory spacetime",
+    "date": "2026-11-17",
+    "venue": "Discover Space.",
+    "url": "https://doi.org/10.1007/s11038-026-09601-6"
    }
   ],
   "euclid": [
    {
-    "title": "Polar-structure galaxies beyond the local Universe: First results from Euclid",
-    "date": "2026-11-13",
+    "title": "Euclid: Precise inference of the defocus wavefront error from image diffraction spike measurements",
+    "date": "2026-11-23",
     "venue": "Astronomy and Astrophysics",
-    "url": "https://doi.org/10.1051/0004-6361/202662552"
+    "url": "https://doi.org/10.1051/0004-6361/202661629"
    },
    {
-    "title": "Forecast Discrimination Between a Bounce and Standard Expansion with DESI and Euclid",
-    "date": "2026-11-11",
+    "title": "Euclid: Quick Data Release (Q1) -- Exploring the detailed visual morphology of galaxies in clusters",
+    "date": "2026-11-23",
+    "venue": "Astronomy and Astrophysics",
+    "url": "https://doi.org/10.1051/0004-6361/202662986"
+   },
+   {
+    "title": "Rosetta Riemann Hypothesis Finite Verification Suite: 10-Theorem PrimeBinaryCompressionBooster, Weierstrass-Euclid Pinch, and R1-R2 BBLR Bridges (v3.4.0-rosetta)",
+    "date": "2026-11-20",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24142305"
-   },
-   {
-    "title": "A Synthetic Tracking Search for Solar System Objects in the Euclid Q1 and Q2 Releases",
-    "date": "2026-11-10",
-    "venue": "Research Notes of the AAS",
-    "url": "https://doi.org/10.3847/2515-5172/aebe27"
+    "url": "https://doi.org/10.5281/zenodo.24403342"
    }
   ],
   "interstellar-objects": [
@@ -232,42 +232,42 @@
   ],
   "gravitational-waves": [
    {
-    "title": "Isothermal Cluster Lensing Time Delays for Gravitational Waves: Month-to-Year Delay Budgets and Follow-Up Windows",
-    "date": "2026-11-14",
+    "title": "Chapter 12 Validation of Model Self-Consistency: Non-Contradiction Verification Based on the Evolution Sequence of Compact Objects and Multi-Messenger Gravitational-Wave Observations",
+    "date": "2026-11-21",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24222005"
+    "url": "https://doi.org/10.5281/zenodo.24411838"
    },
    {
-    "title": "Morse Phase and Waveform Distortion in Type II Lensed Gravitational-Wave Images: Detectability Budgets",
-    "date": "2026-11-14",
+    "title": "Metric Perturbation Reproduction Based on Higgs Field Disturbance and Light Speed Mechanism of Gravitational Waves",
+    "date": "2026-11-21",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24221959"
+    "url": "https://doi.org/10.5281/zenodo.24414613"
    },
    {
-    "title": "Redshift Evolution of the Gravitational-Wave Lensing Optical Depth: Source-Redshift Budgets to Redshift Five",
-    "date": "2026-11-14",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24221858"
+    "title": "Primordial gravitational waves",
+    "date": "2026-11-21",
+    "venue": "",
+    "url": "https://doi.org/10.13140/rg.2.2.33062.08004"
    }
   ],
   "parker-solar-probe": [
    {
-    "title": "Interplanetary Magnetic Field Strength Falloff: A Flux-Conserving Bound Against Parker Solar Probe Values",
-    "date": "2026-11-13",
+    "title": "Stability Analysis of the Proton Hammerhead Distribution Observed by Parker Solar Probe: Linear Theory and Fully Kinetic Simulations under Idealized Conditions",
+    "date": "2026-11-17",
+    "venue": "The Astrophysical Journal",
+    "url": "https://doi.org/10.3847/1538-4357/aeab85"
+   },
+   {
+    "title": "Does Diffusive Shock Acceleration Reach Steady State? Insights from a Near-Sun Shock Observed by Parker Solar Probe",
+    "date": "2026-11-17",
+    "venue": "The Astrophysical Journal Letters",
+    "url": "https://doi.org/10.3847/2041-8213/aeb92d"
+   },
+   {
+    "title": "The Parker Solar Probe Alfvenic Flux: A Wave-Energy Budget from Near-Sun Fluctuations to the Coronal Base",
+    "date": "2026-11-17",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24189069"
-   },
-   {
-    "title": "Effects of Alfvénicity on the compressible energy cascade in magnetohydrodynamic solar-wind turbulence: Evidence from Parker Solar Probe, Solar Orbiter, and WIND observations",
-    "date": "2026-11-05",
-    "venue": "Astronomy and Astrophysics",
-    "url": "https://doi.org/10.1051/0004-6361/202662102"
-   },
-   {
-    "title": "Solar Mass Loss due to Solar Wind, According to Ulysses, Solar Orbiter, and Parker Solar Probe Data",
-    "date": "2026-11-04",
-    "venue": "Vestnik St Petersburg University Mathematics",
-    "url": "https://doi.org/10.1134/s1063454126700482"
+    "url": "https://doi.org/10.5281/zenodo.24299463"
    }
   ]
  }

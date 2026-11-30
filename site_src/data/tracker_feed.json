@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "streams": {
   "artemis": [
    {
@@ -32,6 +32,12 @@
   "chandrayaan-4-5": [],
   "europa-clipper": [
    {
+    "title": "Determining Europa Clipper’s Minimum Radiation Design Factor from Jovian Radiation Environment Variability",
+    "date": "2026-11-28",
+    "venue": "Journal of Spacecraft and Rockets",
+    "url": "https://doi.org/10.2514/1.a36893"
+   },
+   {
     "title": "Neptune Core Engine: Europa Clipper Tracking Orbital Prediction",
     "date": "2026-11-19",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -42,12 +48,6 @@
     "date": "2026-08-20",
     "venue": "Journal of Guidance Control and Dynamics",
     "url": "https://doi.org/10.2514/1.g009868"
-   },
-   {
-    "title": "Detecting an Ocean Inside Callisto With Geodetic Measurements From Europa Clipper and Juice",
-    "date": "2026-08-06",
-    "venue": "Geophysical Research Letters",
-    "url": "https://doi.org/10.1029/2025gl120835"
    }
   ],
   "tianwen-2": [
@@ -58,16 +58,10 @@
     "url": "https://doi.org/10.1016/j.icarus.2026.117357"
    },
    {
-    "title": "Shape, Regolith Size and Thickness, SMFe 0 Content, and Spectral Type of Tianwen-2 Target Asteroid (469219) Kamo‘oalewa",
-    "date": "2026-06-24",
-    "venue": "The Astrophysical Journal",
-    "url": "https://doi.org/10.3847/1538-4357/ae707c"
-   },
-   {
-    "title": "Shape and spin axis determination of the Tianwen-2 target asteroid (469219) Kamo’oalewa from light-curve inversion",
-    "date": "2026-06-01",
-    "venue": "Astronomy and Astrophysics",
-    "url": "https://doi.org/10.1051/0004-6361/202659932"
+    "title": "China launches Tianwen-2 asteroid sample-return mission",
+    "date": "2025-08-01",
+    "venue": "Physics World",
+    "url": "https://doi.org/10.1088/2058-7058/38/07/04"
    }
   ],
   "rubin-lsst": [
@@ -90,47 +84,15 @@
     "url": "https://doi.org/10.3847/1538-4365/ae061b"
    }
   ],
-  "dark-energy": [
-   {
-    "title": "What Builds the a0 Law's Standing Halo? Black Holes, Dark-Energy Conversion and Clock Completions Eliminated, and the Problem Narrowed to Delivery",
-    "date": "2026-11-22",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24431188"
-   },
-   {
-    "title": "Yuanology 372 (Related To Yuanology 369) • Physical Domain of Validity and Four Quantitative Observational Predictions of the Quantum Gravity–Gauge Coupling Scale Relation and Macroscopic Dynamic Dark Energy Formula 圓學37",
-    "date": "2026-11-21",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24425047"
-   },
-   {
-    "title": "Yuanology 370 (《圓學 370》) The \"Safety Valve\" System Preventing the Vacuum Catastrophe in Yuanology 369's Macroscopic Dynamic Dark Energy Density Formula: The Contemporary Electroweak Boundary Holographic Freeze-Out Mechan",
-    "date": "2026-11-21",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24411564"
-   }
-  ],
-  "early-galaxies": [
-   {
-    "title": "The Escape Fraction Budget: Required Ionizing Escape Against the Values Observed in Early Galaxies",
-    "date": "2026-11-17",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24298604"
-   },
-   {
-    "title": "The Nitrogen Excess in Early Galaxies as a Test of Enrichment by Very Massive Stars",
-    "date": "2026-11-13",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24183086"
-   },
-   {
-    "title": "FROM THE INCEPTION OF MATTER TO JWST'S EARLY GALAXIES AND NGC 628",
-    "date": "2026-11-12",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24165833"
-   }
-  ],
+  "dark-energy": [],
+  "early-galaxies": [],
   "biosignatures": [
+   {
+    "title": "Portuguese cave atmospheres reveal rich biosignatures of subterranean life",
+    "date": "2026-11-28",
+    "venue": "Communications Earth & Environment",
+    "url": "https://doi.org/10.1038/s43247-026-04260-x"
+   },
    {
     "title": "Can Statistical Process Control be Applied to Identify and Classify Depressive Disorders from Peripheral Biosignatures?",
     "date": "2026-11-01",
@@ -138,56 +100,50 @@
     "url": "https://openalex.org/W7234670085"
    },
    {
-    "title": "Boron isotope fractionation in siliceous hot spring sinters: Geochemical implications for biosignatures",
-    "date": "2026-10-08",
-    "venue": "Geochimica et Cosmochimica Acta",
-    "url": "https://doi.org/10.1016/j.gca.2026.09.023"
-   },
-   {
-    "title": "Host Immune Biosignatures Predict Septic Shock and Mortality in Solid Organ Transplant Recipients With Gram-Negative Bacteremia",
-    "date": "2026-10-05",
-    "venue": "The Journal of Infectious Diseases",
-    "url": "https://doi.org/10.1093/infdis/jiag466"
+    "title": "Habitability and Potential Biosignatures of Psychrophilic Microorganisms on Europa and Enceladus",
+    "date": "2026-11-01",
+    "venue": "Oxford Journal of Student Scholarship",
+    "url": "https://doi.org/10.65161/recbhk0fmo5cchock"
    }
   ],
   "hubble-tension": [
    {
-    "title": "Spectral running, interacting dark radiation, and the Hubble tension in light of ACT DR6 data",
-    "date": "2026-11-19",
-    "venue": "Physical review. D/Physical review. D.",
-    "url": "https://doi.org/10.1103/c68x-58mj"
-   },
-   {
-    "title": "EqX-QFL (Continuous Spatial Lattice) The Hubble Tension Resolution Continuous Spatial Lattice Damping",
-    "date": "2026-11-18",
+    "title": "Resolving the Cosmological Hubble Tension via Trans-Planckian Horizon Lock Mechanics: Empirical Benchmarking Against Planck, JWST/SH0ES, and DESI Observational Datasets",
+    "date": "2026-11-26",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24332305"
+    "url": "https://doi.org/10.5281/zenodo.24567356"
    },
    {
-    "title": "A phase dependent mechanism for the hubble tension in oscillatory spacetime",
-    "date": "2026-11-17",
-    "venue": "Discover Space.",
-    "url": "https://doi.org/10.1007/s11038-026-09601-6"
+    "title": "Cosmology Reduced to the Universal Identity: Dark Matter, Dark Energy, the Hubble Tension and Heat Death as Projections of the PNBA Dynamic Equation",
+    "date": "2026-11-25",
+    "venue": "Figshare",
+    "url": "https://doi.org/10.6084/m9.figshare.35112040"
+   },
+   {
+    "title": "The Hubble Tension as Category Error: A Local-Void Dissolution",
+    "date": "2026-11-25",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24526277"
    }
   ],
   "euclid": [
+   {
+    "title": "Euclid: Data Release 1 (DR1) -- Bayesian 3D shape inference of star-forming galaxy populations",
+    "date": "2026-11-30",
+    "venue": "Astronomy and Astrophysics",
+    "url": "https://doi.org/10.1051/0004-6361/202662903"
+   },
+   {
+    "title": "Euclid. XI. A two-point correlation approach to diagnosing star-related systematics in the spectroscopic survey",
+    "date": "2026-11-24",
+    "venue": "Astronomy and Astrophysics",
+    "url": "https://doi.org/10.1051/0004-6361/202662965"
+   },
    {
     "title": "Euclid: Precise inference of the defocus wavefront error from image diffraction spike measurements",
     "date": "2026-11-23",
     "venue": "Astronomy and Astrophysics",
     "url": "https://doi.org/10.1051/0004-6361/202661629"
-   },
-   {
-    "title": "Euclid: Quick Data Release (Q1) -- Exploring the detailed visual morphology of galaxies in clusters",
-    "date": "2026-11-23",
-    "venue": "Astronomy and Astrophysics",
-    "url": "https://doi.org/10.1051/0004-6361/202662986"
-   },
-   {
-    "title": "Rosetta Riemann Hypothesis Finite Verification Suite: 10-Theorem PrimeBinaryCompressionBooster, Weierstrass-Euclid Pinch, and R1-R2 BBLR Bridges (v3.4.0-rosetta)",
-    "date": "2026-11-20",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24403342"
    }
   ],
   "interstellar-objects": [
@@ -232,25 +188,31 @@
   ],
   "gravitational-waves": [
    {
-    "title": "Chapter 12 Validation of Model Self-Consistency: Non-Contradiction Verification Based on the Evolution Sequence of Compact Objects and Multi-Messenger Gravitational-Wave Observations",
-    "date": "2026-11-21",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24411838"
+    "title": "Fundamental Noise and Gravitational-Wave Sensitivity of the Laser Interferometer Lunar Antenna (LILA)",
+    "date": "2026-11-26",
+    "venue": "Classical and Quantum Gravity",
+    "url": "https://doi.org/10.1088/1361-6382/aec756"
    },
    {
-    "title": "Metric Perturbation Reproduction Based on Higgs Field Disturbance and Light Speed Mechanism of Gravitational Waves",
-    "date": "2026-11-21",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24414613"
+    "title": "Impact of the Host Galaxy on the Search for Gravitational-wave Microlensing by Compact Objects",
+    "date": "2026-11-26",
+    "venue": "The Astrophysical Journal",
+    "url": "https://doi.org/10.3847/1538-4357/aebc5a"
    },
    {
-    "title": "Primordial gravitational waves",
-    "date": "2026-11-21",
-    "venue": "",
-    "url": "https://doi.org/10.13140/rg.2.2.33062.08004"
+    "title": "Response of Circular Binaries to Monochromatic Gravitational Waves",
+    "date": "2026-11-26",
+    "venue": "Annalen der Physik",
+    "url": "https://doi.org/10.1002/andp.70336"
    }
   ],
   "parker-solar-probe": [
+   {
+    "title": "Statistical Energy Budget of the Solar Wind with Parker Solar Probe and Solar Orbiter. I. Unbalanced Total Energy Radial Evolution",
+    "date": "2026-11-23",
+    "venue": "The Astrophysical Journal",
+    "url": "https://doi.org/10.3847/1538-4357/aeb3ea"
+   },
    {
     "title": "Stability Analysis of the Proton Hammerhead Distribution Observed by Parker Solar Probe: Linear Theory and Fully Kinetic Simulations under Idealized Conditions",
     "date": "2026-11-17",
@@ -262,12 +224,6 @@
     "date": "2026-11-17",
     "venue": "The Astrophysical Journal Letters",
     "url": "https://doi.org/10.3847/2041-8213/aeb92d"
-   },
-   {
-    "title": "The Parker Solar Probe Alfvenic Flux: A Wave-Energy Budget from Near-Sun Fluctuations to the Coronal Base",
-    "date": "2026-11-17",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24299463"
    }
   ]
  }

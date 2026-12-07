@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "streams": {
   "artemis": [
    {
@@ -58,10 +58,16 @@
     "url": "https://doi.org/10.1016/j.icarus.2026.117357"
    },
    {
-    "title": "China launches Tianwen-2 asteroid sample-return mission",
-    "date": "2025-08-01",
-    "venue": "Physics World",
-    "url": "https://doi.org/10.1088/2058-7058/38/07/04"
+    "title": "Shape, Regolith Size and Thickness, SMFe 0 Content, and Spectral Type of Tianwen-2 Target Asteroid (469219) Kamo‘oalewa",
+    "date": "2026-06-24",
+    "venue": "The Astrophysical Journal",
+    "url": "https://doi.org/10.3847/1538-4357/ae707c"
+   },
+   {
+    "title": "Shape and spin axis determination of the Tianwen-2 target asteroid (469219) Kamo’oalewa from light-curve inversion",
+    "date": "2026-06-01",
+    "venue": "Astronomy and Astrophysics",
+    "url": "https://doi.org/10.1051/0004-6361/202659932"
    }
   ],
   "rubin-lsst": [
@@ -72,78 +78,116 @@
     "url": "https://doi.org/10.3847/2515-5172/ae685b"
    },
    {
-    "title": "Rubin Observatory LSST as a large-scale photometric variability survey",
-    "date": "2026-01-02",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.18130241"
-   },
-   {
     "title": "Discovering Cataclysmic Variables from the Rubin Observatory LSST",
     "date": "2025-10-22",
     "venue": "The Astrophysical Journal Supplement Series",
     "url": "https://doi.org/10.3847/1538-4365/ae061b"
+   },
+   {
+    "title": "Expected Impact of Rubin Observatory LSST on NEO Follow-up",
+    "date": "2025-05-19",
+    "venue": "The Astronomical Journal",
+    "url": "https://doi.org/10.3847/1538-3881/adc89f"
    }
   ],
-  "dark-energy": [],
-  "early-galaxies": [],
+  "dark-energy": [
+   {
+    "title": "Yuanology Chapter 393: Parameter-Free Inverse Derivation of Planck Discrete Qubit State Counting (N_qubit) (Via S² Topological Invariant and Reduced Area Reduction of the Original First Equation) — Resolving the 1/4 Blac",
+    "date": "2026-12-06",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24890865"
+   },
+   {
+    "title": "Crisis in Cosmology Tension in the Value of Hubble Constant Between CMB and SH0ES (Supernova, H 0 , for the Equation of State for dark energy)",
+    "date": "2026-12-06",
+    "venue": "",
+    "url": "https://doi.org/10.13140/rg.2.2.29152.93447"
+   },
+   {
+    "title": "IDSM v3.5 Technical Note 01: Zero-Parameter Horizon Veto vs. QCD Vacuum Dark Energy (Lee et al., 2026)",
+    "date": "2026-12-06",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24890759"
+   }
+  ],
+  "early-galaxies": [
+   {
+    "title": "Toroidal Aperture Nucleosynthesis & Early-Universe Metallicity: Forging Heavy Elements Beyond Iron & Resolving JWST's Early Galaxies via Swan's Equation",
+    "date": "2026-11-23",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24456042"
+   },
+   {
+    "title": "Primordial Toroidal Soliton Seeds & Metric Condensation: Explaining JWST's Super-Massive Early Galaxies Without Dark Matter via Swan's Equation",
+    "date": "2026-11-22",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24435648"
+   },
+   {
+    "title": "The Escape Fraction Budget: Required Ionizing Escape Against the Values Observed in Early Galaxies",
+    "date": "2026-11-17",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24298604"
+   }
+  ],
   "biosignatures": [
    {
-    "title": "Portuguese cave atmospheres reveal rich biosignatures of subterranean life",
-    "date": "2026-11-28",
-    "venue": "Communications Earth & Environment",
-    "url": "https://doi.org/10.1038/s43247-026-04260-x"
+    "title": "From T Associations to Pre-Biosignatures: How Ambartsumian’s Paradigm of an Active, Evolving Universe Shapes the Search for Life in the Solar Neighborhood",
+    "date": "2026-12-01",
+    "venue": "Communications of the Byurakan Astrophysical Observatory",
+    "url": "https://doi.org/10.52526/25792776-26.73.2-375"
    },
    {
-    "title": "Can Statistical Process Control be Applied to Identify and Classify Depressive Disorders from Peripheral Biosignatures?",
-    "date": "2026-11-01",
-    "venue": "Chemical engineering transactions",
-    "url": "https://openalex.org/W7234670085"
+    "title": "On Collinearity and the Interpretation of Heart Rate Variability Biosignatures in Alcohol Craving Detection: A Response to Mehdi et al.",
+    "date": "2026-12-01",
+    "venue": "Addiction Biology",
+    "url": "https://doi.org/10.1111/adb.70213"
    },
    {
-    "title": "Habitability and Potential Biosignatures of Psychrophilic Microorganisms on Europa and Enceladus",
-    "date": "2026-11-01",
-    "venue": "Oxford Journal of Student Scholarship",
-    "url": "https://doi.org/10.65161/recbhk0fmo5cchock"
+    "title": "Methodological Considerations When Modelling Collinear Heart Rate Variability Biosignatures in Alcohol Craving Detection: Comment on Mei et al. (2026)",
+    "date": "2026-12-01",
+    "venue": "Addiction Biology",
+    "url": "https://doi.org/10.1111/adb.70212"
    }
   ],
   "hubble-tension": [
    {
-    "title": "Resolving the Cosmological Hubble Tension via Trans-Planckian Horizon Lock Mechanics: Empirical Benchmarking Against Planck, JWST/SH0ES, and DESI Observational Datasets",
-    "date": "2026-11-26",
+    "title": "Result of the Hubble Tension Test of the Subjection Theory: Blind Σ Lists Compared with Measured Velocities",
+    "date": "2026-12-04",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24567356"
+    "url": "https://doi.org/10.5281/zenodo.24829695"
    },
    {
-    "title": "Cosmology Reduced to the Universal Identity: Dark Matter, Dark Energy, the Hubble Tension and Heat Death as Projections of the PNBA Dynamic Equation",
-    "date": "2026-11-25",
-    "venue": "Figshare",
-    "url": "https://doi.org/10.6084/m9.figshare.35112040"
+    "title": "Alleviating the Hubble tension in the phantom regime using coupled dark energy–dark matter interaction",
+    "date": "2026-12-02",
+    "venue": "Physics of the Dark Universe",
+    "url": "https://doi.org/10.1016/j.dark.2026.102539"
    },
    {
-    "title": "The Hubble Tension as Category Error: A Local-Void Dissolution",
-    "date": "2026-11-25",
+    "title": "Detective notes on astronomical anomalies: thirty-one cases from the Hubble tension to flux ropes, ANITA and neutron-star heat, read for patterns",
+    "date": "2026-12-02",
     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24526277"
+    "url": "https://doi.org/10.5281/zenodo.24758462"
    }
   ],
   "euclid": [
    {
-    "title": "Euclid: Data Release 1 (DR1) -- Bayesian 3D shape inference of star-forming galaxy populations",
-    "date": "2026-11-30",
-    "venue": "Astronomy and Astrophysics",
-    "url": "https://doi.org/10.1051/0004-6361/202662903"
+    "title": "Pre-Registered Zero-Parameter Gravitational Predictions for Euclid DR1, Gaia DR4, and Rubin LSST",
+    "date": "2026-12-05",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24853430"
    },
    {
-    "title": "Euclid. XI. A two-point correlation approach to diagnosing star-related systematics in the spectroscopic survey",
-    "date": "2026-11-24",
-    "venue": "Astronomy and Astrophysics",
-    "url": "https://doi.org/10.1051/0004-6361/202662965"
+    "title": "Logarithmic f (R, T) gravity with exact energy exchange: complete linear perturbations, joint cosmological constraints, and Euclid forecasts",
+    "date": "2026-12-04",
+    "venue": "International Journal of Modern Physics A",
+    "url": "https://doi.org/10.1142/s0217751x27500187"
    },
    {
-    "title": "Euclid: Precise inference of the defocus wavefront error from image diffraction spike measurements",
-    "date": "2026-11-23",
-    "venue": "Astronomy and Astrophysics",
-    "url": "https://doi.org/10.1051/0004-6361/202661629"
+    "title": "RSIT blind prediction ledger for DESI full-survey BAO and Euclid DR1",
+    "date": "2026-12-02",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24755372"
    }
   ],
   "interstellar-objects": [
@@ -188,25 +232,31 @@
   ],
   "gravitational-waves": [
    {
-    "title": "Fundamental Noise and Gravitational-Wave Sensitivity of the Laser Interferometer Lunar Antenna (LILA)",
-    "date": "2026-11-26",
-    "venue": "Classical and Quantum Gravity",
-    "url": "https://doi.org/10.1088/1361-6382/aec756"
+    "title": "Resolving Unsolved Gravitational-Wave Phenomena in the LISA Space Mission via Trans-Planckian Horizon Lock Mechanics: Regularizing EMRI Strong-Field Singularities, TDI Arm-Flexing Noise, and Stochastic Backgrounds",
+    "date": "2026-12-05",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24869600"
    },
    {
-    "title": "Impact of the Host Galaxy on the Search for Gravitational-wave Microlensing by Compact Objects",
-    "date": "2026-11-26",
-    "venue": "The Astrophysical Journal",
-    "url": "https://doi.org/10.3847/1538-4357/aebc5a"
+    "title": "Do cosmic string segments emit gravitational waves?",
+    "date": "2026-12-04",
+    "venue": "Journal of High Energy Physics",
+    "url": "https://doi.org/10.1007/jhep12(2026)041"
    },
    {
-    "title": "Response of Circular Binaries to Monochromatic Gravitational Waves",
-    "date": "2026-11-26",
-    "venue": "Annalen der Physik",
-    "url": "https://doi.org/10.1002/andp.70336"
+    "title": "CP-violating multi-field phase transitions and gravitational waves in a hidden NJL sector",
+    "date": "2026-12-04",
+    "venue": "Journal of High Energy Physics",
+    "url": "https://doi.org/10.1007/jhep12(2026)059"
    }
   ],
   "parker-solar-probe": [
+   {
+    "title": "\"From Parker Solar Probe (PSP) to Solar Close Observations and Proximity Experiments (SCOPE) mission: Thermal control coatings design and ground equivalent qualification strategies for novel extreme solar proximity missi",
+    "date": "2026-12-01",
+    "venue": "Extreme Materials",
+    "url": "https://doi.org/10.1016/j.exm.2026.100064"
+   },
    {
     "title": "Statistical Energy Budget of the Solar Wind with Parker Solar Probe and Solar Orbiter. I. Unbalanced Total Energy Radial Evolution",
     "date": "2026-11-23",
@@ -218,12 +268,6 @@
     "date": "2026-11-17",
     "venue": "The Astrophysical Journal",
     "url": "https://doi.org/10.3847/1538-4357/aeab85"
-   },
-   {
-    "title": "Does Diffusive Shock Acceleration Reach Steady State? Insights from a Near-Sun Shock Observed by Parker Solar Probe",
-    "date": "2026-11-17",
-    "venue": "The Astrophysical Journal Letters",
-    "url": "https://doi.org/10.3847/2041-8213/aeb92d"
    }
   ]
  }
